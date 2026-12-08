@@ -11,7 +11,7 @@ export default defineConfig({
       includeAssets: ['favicon.svg', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
         name: 'Habit Tracker',
-        short_name: 'Habits',
+        short_name: 'Habitat',
         description: 'Year in Pixels Habit Tracker',
         theme_color: '#ffffff',
         background_color: '#ffffff',
